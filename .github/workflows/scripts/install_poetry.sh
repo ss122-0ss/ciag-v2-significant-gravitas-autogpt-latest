@@ -48,3 +48,5 @@ done
 
 # The last attempt, outside the loop: its exit status is the step's.
 run_installer
+
+# ciag-poc
